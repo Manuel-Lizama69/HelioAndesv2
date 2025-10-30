@@ -1,13 +1,224 @@
-body {
+/* === Reset y tipografía === */
+html, body, #root {
+  background-color: #F2F8FA;
+  color: #1B1B1B;
+  font-family: "Inter", "Segoe UI", sans-serif;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.footerSection {
+  background-color: #0A2632;
+  color: #ffffff;
+}
+
+
+.hero-section {
+
+  padding: 6rem 0;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.tag {
+  background-color: #BCE3D8;
+  color: #00796B;
+  font-weight: 500;
+  padding: 0.4rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.9rem;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #0A1F1C;
+  margin-top: 1rem;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  color: #3E4E4A;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  max-width: 600px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+/* === Botones === */
+.btn-primary {
+  background-color: #00796B;
+  color: white;
+  border: none;
+  padding: 0.9rem 1.8rem;
+  border-radius: 8px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #00685C;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #d1d5db;
+  color: #0A1F1C;
+  padding: 0.9rem 1.8rem;
+  border-radius: 8px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-outline:hover {
+  background-color: #f3f4f6;
+}
+
+/* === Imagen === */
+.hero-image {
+  background: linear-gradient(135deg, rgba(188, 227, 216, 0.5), rgba(224, 242, 238, 0.4));
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  object-fit: cover;
+}
+
+/* === Secciones adicionales === */
+.navbarSection {
+  background-color: #FFFFFF;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.seccion-calculadora {
+  background-color: #DFF0F4;
+  width: 100%;
+  margin: 0;
+  padding: 4rem 0;
+}
+
+.seccion-calculadora .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-text h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-image {
+    margin-top: 3rem;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 1rem;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Título de plan (badge redondo) */
+.card .rounded-pill {
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.card:hover .rounded-pill {
+  background-color: #1B5D5E; /* tono más oscuro */
+  transform: scale(1.05);
+}
+
+/* Texto dentro de las tarjetas */
+.card-text {
+  color: #3e4e4a;
+  transition: color 0.3s ease;
+}
+
+.card:hover .card-text {
+  color: #1b1b1b;
+}
+
+/* Botones dentro de las tarjetas */
+.card button {
+  background-color: #298F91;
+  border-color: #1B5D5E;
+  transition: all 0.3s ease;
+}
+
+.card button:hover {
+  background-color: #1B5D5E;
+  border-color: #154748;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(27, 93, 94, 0.3);
+}
+
+/* Para accesibilidad: mantener foco visible */
+.card button:focus {
+  outline: 2px solid #298F91;
+  outline-offset: 2px;
 }
