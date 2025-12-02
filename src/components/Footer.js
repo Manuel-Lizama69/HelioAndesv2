@@ -17,6 +17,8 @@ function FooterPrincipal() {
                     <a href="/privacidad" className="text-light text-decoration-none mx-2">Privacidad</a>
                     <span className="mx-2">-</span>
                     <a href="/terminos" className="text-light text-decoration-none mx-2">Términos </a>
+                    <span className="mx-2">-</span>
+                    <a href="/dashboard" className="text-light text-decoration-none mx-2">Dashboard </a>
                     </div>
                 </div>
                 

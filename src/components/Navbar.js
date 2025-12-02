@@ -1,24 +1,26 @@
-import React from 'react';
-import Container from 'react-bootstrap/Container';
-import Nav from 'react-bootstrap/Nav';
-import Navbar from 'react-bootstrap/Navbar';
+import React from "react";
+import Container from "react-bootstrap/Container";
+import Nav from "react-bootstrap/Nav";
+import Navbar from "react-bootstrap/Navbar";
+import { Link } from "react-router-dom";
 
 function NavbarPrincipal() {
     return (
         <Navbar expand="lg" className="navbarSection bg-body-tertiary">
             <Container>
-                <Navbar.Brand href="#home">HelioAndes</Navbar.Brand>
+                <Navbar.Brand as={Link} to="/">HelioAndes</Navbar.Brand>
                 <Navbar.Toggle aria-controls="basic-navbar-nav" />
                 <Navbar.Collapse id="basic-navbar-nav">
                     <Nav className="ms-auto">
-                        <Nav.Link href="#home">Inicio</Nav.Link>
-                        <Nav.Link href="#link">Servicios</Nav.Link>
-                        <Nav.Link href="#link">Soluciones</Nav.Link>
-                        <Nav.Link href="#demo-calculadora">DEMO</Nav.Link>
-                        <Nav.Link href="#link">Planes</Nav.Link>
-                        <Nav.Link href="#link">Testimonios</Nav.Link>
-                        <Nav.Link href="#link">FAQ</Nav.Link>
-                        <Nav.Link href="#link">Contacto</Nav.Link>
+
+                        <Nav.Link as={Link} to="/">Inicio</Nav.Link>
+                        <Nav.Link as={Link} to="/servicios">Servicios</Nav.Link>
+                        <Nav.Link as={Link} to="/soluciones">Soluciones</Nav.Link><Nav.Link as={Link} to="/demo-calculadora">Demo</Nav.Link>
+                        <Nav.Link as={Link} to="/planes">Planes</Nav.Link>
+                        <Nav.Link as={Link} to="/testimonios">Testimonios</Nav.Link>
+                        <Nav.Link as={Link} to="/faq">FAQ</Nav.Link>
+                        <Nav.Link as={Link} to="/contacto">Contacto</Nav.Link>
+
                     </Nav>
                 </Navbar.Collapse>
             </Container>
