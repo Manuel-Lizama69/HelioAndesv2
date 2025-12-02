@@ -38,9 +38,10 @@ function ContactoPrincipal() {
 
                     <div className='d-flex gap-2 mt-3'>
                         <Button className='mt-2' style={{ backgroundColor: '#298F91', borderColor: '#1B5D5E' }}>Enviar</Button>
-                        <Button className='mt-2 btn-light border' onClick={(e) => {
-                            nombre("");
-                            correoElectronico("");
+                        <Button className='mt-2 btn-light border' onClick={() => {
+                            setNombre("");
+                            setCorreoElectronico("");
+                            setMensaje("");
                         }}>Limpiar</Button>
                     </div>
 

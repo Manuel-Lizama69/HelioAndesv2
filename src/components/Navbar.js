@@ -2,25 +2,26 @@ import React from "react";
 import Container from "react-bootstrap/Container";
 import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
-import { Link } from "react-router-dom";
 
 function NavbarPrincipal() {
     return (
         <Navbar expand="lg" className="navbarSection bg-body-tertiary">
             <Container>
-                <Navbar.Brand as={Link} to="/">HelioAndes</Navbar.Brand>
+                <Navbar.Brand href="#">HelioAndes</Navbar.Brand>
                 <Navbar.Toggle aria-controls="basic-navbar-nav" />
                 <Navbar.Collapse id="basic-navbar-nav">
                     <Nav className="ms-auto">
+                        <Nav.Link href="#">Inicio</Nav.Link>
+                        <Nav.Link href="#">Servicios</Nav.Link>
+                        <Nav.Link href="#">Soluciones</Nav.Link>
 
-                        <Nav.Link as={Link} to="/">Inicio</Nav.Link>
-                        <Nav.Link as={Link} to="/servicios">Servicios</Nav.Link>
-                        <Nav.Link as={Link} to="/soluciones">Soluciones</Nav.Link><Nav.Link as={Link} to="/demo-calculadora">Demo</Nav.Link>
-                        <Nav.Link as={Link} to="/planes">Planes</Nav.Link>
-                        <Nav.Link as={Link} to="/testimonios">Testimonios</Nav.Link>
-                        <Nav.Link as={Link} to="/faq">FAQ</Nav.Link>
-                        <Nav.Link as={Link} to="/contacto">Contacto</Nav.Link>
+                        {/* ⭐ Este es el ÚNICO que hace scroll */}
+                        <Nav.Link href="#demo-calculadora">Demo</Nav.Link>
 
+                        <Nav.Link href="#">Planes</Nav.Link>
+                        <Nav.Link href="#">Testimonios</Nav.Link>
+                        <Nav.Link href="#">FAQ</Nav.Link>
+                        <Nav.Link href="#">Contacto</Nav.Link>
                     </Nav>
                 </Navbar.Collapse>
             </Container>
